@@ -324,7 +324,6 @@
     (as-contract (stx-transfer? amount tx-sender contract-owner))
   )
 )
-
 ;; Close current payroll period
 (define-public (close-payroll-period)
   (let
