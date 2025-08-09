@@ -308,7 +308,6 @@
     error u0
   )
 )
-
 ;; Fund the contract
 (define-public (fund-payroll (amount uint))
   (begin
