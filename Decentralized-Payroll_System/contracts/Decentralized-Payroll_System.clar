@@ -199,7 +199,6 @@
     )
   )
 )
-
 ;; Payroll functions
 (define-public (process-payroll (employee-id uint))
   (let
