@@ -118,7 +118,6 @@
     )
   )
 )
-
 ;; Employee management functions
 (define-public (add-employee 
   (wallet principal) 
