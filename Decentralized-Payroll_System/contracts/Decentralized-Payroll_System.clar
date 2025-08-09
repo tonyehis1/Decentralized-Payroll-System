@@ -316,7 +316,6 @@
     (stx-transfer? amount tx-sender (as-contract tx-sender))
   )
 )
-
 ;; Emergency withdrawal
 (define-public (emergency-withdraw (amount uint))
   (begin
